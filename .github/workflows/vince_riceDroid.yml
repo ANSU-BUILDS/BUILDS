@@ -94,7 +94,7 @@ jobs:
           uses: svenstaro/upload-release-action@v2
           with:
             repo_token: ${{ secrets.RELEASE_TOKEN }}
-            repo_name: Lineageos/shiba-release
+            repo_name: ANSU-BUILDS/shiba-release
             tag: ${{ steps.tag_code.outputs.TAG }}
             release_name: ${{ steps.tag_code.outputs.TAG }}
             file_glob: true
