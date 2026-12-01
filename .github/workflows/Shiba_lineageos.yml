@@ -1,6 +1,6 @@
 name: shiba lineageos
 on:
-  workflow_dispatch
+ workflow_dispatch
   
 concurrency:
   group: ${{  github.ref }}
